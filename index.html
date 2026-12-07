@@ -341,8 +341,11 @@
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
+      <a href="#publications">Publications</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
+      <a href="#honors">Honors</a>
+      <a href="#teaching">Teaching &amp; Talks</a>
     </nav>
 
     <div>
@@ -403,19 +406,30 @@
       <h2 class="section-title">Work Experience</h2>
       <div class="entry">
         <div>
-          <div class="entry-title">Data Scientist</div>
-          <div class="entry-sub">Holding Bourjon Investment</div>
+          <div class="entry-title">Research Engineer — NLP &amp; Voice AI</div>
+          <div class="entry-sub">Bivariant</div>
         </div>
-        <div class="entry-sub" style="text-align:right;">Benin</div>
-        <div class="entry-desc">Built and deployed machine learning pipelines for business analytics and decision-support systems.</div>
+        <div class="entry-sub" style="text-align:right;">Apr 2025 – Present<br>France (remote)</div>
+        <div class="entry-desc">Contributed to setting up audio + text data-collection protocols for Fon in the Republic of Benin.</div>
+        <div class="entry-desc">Co-developed the data R&amp;D pipeline (collection, alignment, quality control) behind the open-weight Griot models: 1,000 hours across 18 African languages, including Fon and Baatonou (Bariba), used to fine-tune standard open architectures. <a href="https://huggingface.co/bivariant/Griot-MT-1.3B-ALL" target="_blank">Griot-MT</a> reaches 38.1 BLEU / 58.0 chrF++ over 36 French↔African directions (vs 16.1 / 33.5 for NLLB-200 1.3B); <a href="https://huggingface.co/bivariant/Griot-ASR-W-0.8-ALL" target="_blank">Griot-ASR</a> reaches a WER of 18.6% on Fon and 22.2% on Baatonou, on conversational speech.</div>
+        <div class="entry-desc">Co-developed a proprietary voice agent for Beninese languages in the Republic of Benin, with ASR, MT and TTS all built in-house: Fon data collection and model engineering toward frontier Fon models, multi-speaker and code-switching support in every component, millisecond-scale inference and real-time streaming in production.</div>
+        <div class="entry-desc">Contributed to the Lingala and Swahili subtitling project for TV5MONDE+ (2026). Built an end-to-end data anonymization app with Benin's ASIN for GDPR-aligned public-sector data processing.</div>
       </div>
       <div class="entry">
         <div>
-          <div class="entry-title">Data Scientist</div>
-          <div class="entry-sub">Bivariant</div>
+          <div class="entry-title">Computer Vision Engineer (thesis research)</div>
+          <div class="entry-sub">LSRIA</div>
         </div>
-        <div class="entry-sub" style="text-align:right;">Benin</div>
-        <div class="entry-desc">Developed data science solutions and predictive models for client-facing products.</div>
+        <div class="entry-sub" style="text-align:right;">Dec 2024 – Jul 2025<br>Benin (on-site)</div>
+        <div class="entry-desc">Architected a hybrid segmentation pipeline for ischemic stroke detection in CT scans on a dataset of fewer than 200 samples, raising mIoU from 0.14 to 0.778 (+82%), validated with neurologists over 7 months.</div>
+      </div>
+      <div class="entry">
+        <div>
+          <div class="entry-title">Data Scientist &amp; Project Manager Intern</div>
+          <div class="entry-sub">Holding Bourjon Investment</div>
+        </div>
+        <div class="entry-sub" style="text-align:right;">Jul – Sep 2024<br>Benin</div>
+        <div class="entry-desc">Built SVM, MLP and time-series models on national education data, and an automated OCR + NLP pipeline for insurance documents. Developed a real-time workplace activity detection system (YOLO + OpenCV) to optimize resource allocation.</div>
       </div>
     </section>
 
@@ -423,17 +437,32 @@
       <h2 class="section-title">Education</h2>
       <div class="entry">
         <div>
-          <div class="entry-title">Artificial Intelligence</div>
-          <div class="entry-sub">Institut de Formation et de Recherche en Informatique (IFRI)</div>
+          <div class="entry-title">B.Sc. Computer Science, Artificial Intelligence track</div>
+          <div class="entry-sub">Institut de Formation et de Recherche en Informatique (IFRI), Université d'Abomey-Calavi</div>
         </div>
-        <div class="entry-sub">Benin</div>
+        <div class="entry-sub" style="text-align:right;">2022 – 2025<br>Benin</div>
+        <div class="entry-desc">Final average 15.17/20 (GPA 3.53/4.00), Mention Bien (High Honors). Academic Excellence Scholarship in all three years.</div>
+        <div class="entry-desc">Thesis: <em>Automatic detection of hypodensity on CT imaging for ischemic stroke screening</em>, supervised by Dr. Arnaud Ahouandjinou and co-supervised by Dr. Wahabou Taba Chabi. Defended on 28 November 2025, graded 16/20.</div>
       </div>
       <div class="entry">
         <div>
-          <div class="entry-title">Secondary Education</div>
-          <div class="entry-sub">CS Sainte Bakhita</div>
+          <div class="entry-title">Baccalauréat (High School Diploma), Série D (Mathematics &amp; Life Sciences)</div>
+          <div class="entry-sub">CS Sainte Bakhita (private school)</div>
         </div>
-        <div class="entry-sub">Benin</div>
+        <div class="entry-sub" style="text-align:right;">2022<br>Benin</div>
+        <div class="entry-desc">Mention Très Bien (Highest Honors).</div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2 class="section-title">Publications</h2>
+      <div class="entry">
+        <div>
+          <div class="entry-title">Breast Lesion Detection from Community-Acquired POCUS Images: A Framework Proposal Based on Transfer Learning for Improved Screening in Africa</div>
+          <div class="entry-sub">T. I. A. Gbolahan, <strong style="font-weight:500;color:var(--text);">J. Hounton</strong>, A. Cocouvi, J. S. Missihoun, R. Hovozounkou, G. S. Legbassi, S. T. C. Minaba, N. D. A. Bankole, T. Musah, C. Kalaiwo, A. M. Iorumbur, C. Raymond, U. Anazodo, W. K. Taba Chabi</div>
+        </div>
+        <div class="entry-sub" style="text-align:right;">2026</div>
+        <div class="entry-desc">MIRASOL — Medical Image Computing in Resource Constrained Settings Workshop &amp; Knowledge Interchange. <a href="https://openreview.net/forum?id=jXhgVriLPk" target="_blank">OpenReview →</a></div>
       </div>
     </section>
 
@@ -449,19 +478,37 @@
         <div class="skill-row">
           <span class="skill-label">NLP</span>
           <div class="tags">
-            <span class="tag">RAG</span><span class="tag">LLMs</span><span class="tag">Seq2Seq</span><span class="tag">Language Modeling</span><span class="tag">MT</span><span class="tag">ASR</span><span class="tag">fairseq</span>
+            <span class="tag">RAG</span><span class="tag">LLMs</span><span class="tag">Seq2Seq</span><span class="tag">Language Modeling</span><span class="tag">MT</span><span class="tag">fairseq</span><span class="tag">LangGraph</span><span class="tag">BERT/Gemma fine-tuning</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">Speech</span>
+          <div class="tags">
+            <span class="tag">ASR</span><span class="tag">TTS</span><span class="tag">Whisper</span><span class="tag">Per-language adapters</span><span class="tag">Code-switching</span><span class="tag">Data collection</span><span class="tag">librosa</span>
           </div>
         </div>
         <div class="skill-row">
           <span class="skill-label">Computer Vision</span>
           <div class="tags">
-            <span class="tag">Segmentation</span><span class="tag">Detection</span><span class="tag">Classification</span><span class="tag">OpenCV</span><span class="tag">Medical Imaging</span>
+            <span class="tag">Segmentation</span><span class="tag">Detection</span><span class="tag">Classification</span><span class="tag">OpenCV</span><span class="tag">YOLO</span><span class="tag">MediaPipe</span><span class="tag">Medical Imaging</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">Programming</span>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">C</span><span class="tag">C++</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">SQL</span><span class="tag">LaTeX</span>
           </div>
         </div>
         <div class="skill-row">
           <span class="skill-label">Tools</span>
           <div class="tags">
-            <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">librosa</span><span class="tag">HuggingFace</span><span class="tag">Git</span><span class="tag">Low-resource GPU</span>
+            <span class="tag">HuggingFace</span><span class="tag">scikit-learn</span><span class="tag">Flask</span><span class="tag">Streamlit</span><span class="tag">Git</span><span class="tag">Roboflow</span><span class="tag">Low-resource GPU</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">Certifications</span>
+          <div class="tags">
+            <span class="tag">Data Scientist — Africa TechUp Tour 2024</span><span class="tag">NLP Specialization — DeepLearning.AI</span><span class="tag">TensorFlow</span><span class="tag">OpenCV</span>
           </div>
         </div>
         <div class="skill-row">
@@ -479,12 +526,23 @@
 
         <div class="project-card">
           <div class="project-header">
+            <span class="project-name">Griot — Open-weight MT &amp; ASR for 18 African languages</span>
+            <span class="project-domain">Speech · NLP · Bivariant</span>
+          </div>
+          <p class="project-desc">Co-developed the data pipeline (collection, alignment, quality control) that gathered 1,000 hours across 18 African languages, including Fon and Baatonou, then used it to fine-tune standard open architectures. <a href="https://huggingface.co/bivariant/Griot-MT-1.3B-ALL" target="_blank">Griot-MT</a>: 38.1 BLEU / 58.0 chrF++ over 36 French↔African directions, more than double NLLB-200 1.3B. <a href="https://huggingface.co/bivariant/Griot-ASR-W-0.8-ALL" target="_blank">Griot-ASR</a>: WER of 18.6% on Fon and 22.2% on Baatonou, on conversational speech.</p>
+          <div class="project-tags">
+            <span class="tag">Data Collection</span><span class="tag">Whisper</span><span class="tag">LoRA Adapters</span><span class="tag">African NLP</span><span class="tag">Open-weight</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
             <span class="project-name">Stroke Segmentation</span>
             <span class="project-domain">Medical CV · 7 months</span>
           </div>
-          <p class="project-desc">Double-level solution for stroke detection on CT scan images. Combined a DL U-Net with pretrained classification layers for domain adaptation to segment the four vascular brain areas. Applied Chan-Vese algorithm to detect hypodensity zones and automate diagnosis. Proved efficiency under low-resource dataset constraints.</p>
+          <p class="project-desc">Two-stage, interpretable pipeline for ischemic stroke detection on CT scans, built as my B.Sc. thesis. A U-Net segments the four vascular territories of the brain (ACA, left and right MCA, PCA), then the Chan-Vese algorithm isolates hypodense regions within each territory. On a small, manually annotated dataset, mIoU rose from 0.14 to 0.778 (+82%), and a U-Net trained from scratch outperformed ImageNet-pretrained backbones. Validated with neurologists.</p>
           <div class="project-tags">
-            <span class="tag">TensorFlow</span><span class="tag">U-Net</span><span class="tag">Chan-Vese</span><span class="tag">Domain Adaptation</span>
+            <span class="tag">TensorFlow</span><span class="tag">U-Net</span><span class="tag">Chan-Vese</span><span class="tag">Small Data</span><span class="tag">Streamlit</span>
           </div>
         </div>
 
@@ -515,7 +573,7 @@
             <span class="project-name">Fongbe Translation</span>
             <span class="project-domain">NLP · Low-resource</span>
           </div>
-          <p class="project-desc">Neural machine translation model built with fairseq for French → Fongbe translation. Contributing to NLP accessibility for a low-resource African language spoken in Benin.</p>
+          <p class="project-desc">Neural machine translation model built with fairseq for French → Fongbe translation (2024). Contributing to NLP accessibility for a low-resource African language spoken in Benin.</p>
           <div class="project-tags">
             <span class="tag">fairseq</span><span class="tag">NMT</span><span class="tag">African NLP</span>
           </div>
@@ -548,9 +606,20 @@
             <span class="project-name">AfriCanTalk</span>
             <span class="project-domain">CV · African Languages</span>
           </div>
-          <p class="project-desc">Computer vision system to translate African sign language into text and audio output, bridging communication accessibility for sign language users.</p>
+          <p class="project-desc">Real-time speech translation and sign-language recognition for African languages, turning signs into text and audio output. Built by team NOVA at the Benin Multimodal AI Hackathon (May 2024): 8th of 75 submitted projects, among 2,058 participants.</p>
           <div class="project-tags">
-            <span class="tag">Computer Vision</span><span class="tag">Sign Language</span><span class="tag">Africa</span>
+            <span class="tag">YOLOv8</span><span class="tag">MediaPipe</span><span class="tag">Sign Language</span><span class="tag">Hackathon</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-name">Telecom Customer Assistant</span>
+            <span class="project-domain">NLP · Conversational AI</span>
+          </div>
+          <p class="project-desc">Customer-service assistant for the Celtiis telecom network with conversational memory, so that it keeps track of what the customer said earlier in the conversation. NLP course project (2025).</p>
+          <div class="project-tags">
+            <span class="tag">LLM</span><span class="tag">Memory</span><span class="tag">RAG</span>
           </div>
         </div>
 
@@ -570,7 +639,7 @@
             <span class="project-name">AudiBot</span>
             <span class="project-domain">NLP · Hackathon</span>
           </div>
-          <p class="project-desc">RAG-based sales chatbot built with teammates at the Deep Learning Indaba Ghana hackathon. Answers product and sales questions in a conversational interface.</p>
+          <p class="project-desc">RAG-based sales chatbot built with teammates at the Deep Learning IndabaX Ghana 2023 hackathon (remote participation). Answers product and sales questions in a conversational interface.</p>
           <div class="project-tags">
             <span class="tag">RAG</span><span class="tag">Chatbot</span><span class="tag">Indaba</span>
           </div>
@@ -581,7 +650,7 @@
             <span class="project-name">Trashbox Detection</span>
             <span class="project-domain">CV · Robotics</span>
           </div>
-          <p class="project-desc">Object detection model to identify trash bins by color type, enabling a robot to sort waste correctly. Team project combining CV and robotics integration.</p>
+          <p class="project-desc">Vision system for a waste-sorting robot that recognises bins, bin colours and waste types. As the team's computer-vision lead, I represented IFRI at the first Tekbot Robotics Challenge (Nov 2023 – Jan 2024), where we finished 3rd.</p>
           <div class="project-tags">
             <span class="tag">Detection</span><span class="tag">OpenCV</span><span class="tag">Robotics</span>
           </div>
@@ -602,7 +671,86 @@
           <span class="tag">Clustering from Scratch</span>
           <span class="tag">StopWords from Scratch</span>
           <span class="tag">Text Processing Pipeline</span>
+          <span class="tag">OCR from Scratch</span>
+          <span class="tag">Exam Timetabling (Optimization)</span>
+          <span class="tag">LLM Mechanics Library</span>
+          <span class="tag">Course Scheduling App</span>
         </div>
+      </div>
+    </section>
+
+    <section id="honors">
+      <h2 class="section-title">Honors &amp; Competitions</h2>
+      <div class="entry">
+        <div>
+          <div class="entry-title">Academic Excellence Scholarship</div>
+          <div class="entry-sub">IFRI — awarded in each of the three years of the B.Sc.</div>
+        </div>
+        <div class="entry-sub" style="text-align:right;">2022 – 2025</div>
+      </div>
+      <div class="entry">
+        <div>
+          <div class="entry-title">3rd place — Tekbot Robotics Challenge (1st edition)</div>
+          <div class="entry-sub">Represented IFRI; computer-vision lead of a waste-sorting robot</div>
+        </div>
+        <div class="entry-sub" style="text-align:right;">2023 – 2024</div>
+      </div>
+      <div class="entry">
+        <div>
+          <div class="entry-title">8th of 75 submitted projects — Benin Multimodal AI Hackathon</div>
+          <div class="entry-sub">2,058 participants; team NOVA, project AfriCanTalk</div>
+        </div>
+        <div class="entry-sub" style="text-align:right;">2024</div>
+      </div>
+      <div class="entry">
+        <div>
+          <div class="entry-title">Top 10 — Student hydraulics competition</div>
+          <div class="entry-sub">Under the aegis of Université d'Abomey-Calavi and INE</div>
+        </div>
+        <div class="entry-sub" style="text-align:right;">2024</div>
+      </div>
+      <div class="entry">
+        <div>
+          <div class="entry-title">Deep Learning IndabaX Ghana hackathon</div>
+          <div class="entry-sub">Remote participation — AudiBot, a RAG-based sales assistant</div>
+        </div>
+        <div class="entry-sub" style="text-align:right;">2023</div>
+      </div>
+    </section>
+
+    <section id="teaching">
+      <h2 class="section-title">Teaching, Mentoring &amp; Talks</h2>
+      <div class="entry">
+        <div>
+          <div class="entry-title">Assistant Mentor — NLP &amp; Audio Processing</div>
+          <div class="entry-sub">International AI Olympiad (Benin track)</div>
+        </div>
+        <div class="entry-sub" style="text-align:right;">Jul 2026</div>
+        <div class="entry-desc">Taught audio processing fundamentals within the NLP module to the Beninese candidates.</div>
+      </div>
+      <div class="entry">
+        <div>
+          <div class="entry-title">AI Mentor</div>
+          <div class="entry-sub">Sèmè City — Youth Program</div>
+        </div>
+        <div class="entry-sub" style="text-align:right;">2026 – Present</div>
+        <div class="entry-desc">Trains secondary-school students in Artificial Intelligence fundamentals.</div>
+      </div>
+      <div class="entry">
+        <div>
+          <div class="entry-title">Featured Speaker</div>
+          <div class="entry-sub">Google Developer Group (GDG) &amp; Club IAOT (IFRI)</div>
+        </div>
+        <div class="entry-sub" style="text-align:right;">2024</div>
+        <div class="entry-desc">Technical deep-dives on AI agents and object tracking.</div>
+      </div>
+      <div class="entry">
+        <div>
+          <div class="entry-title">Community Tech Lead (Volunteer)</div>
+          <div class="entry-sub">Nova</div>
+        </div>
+        <div class="entry-sub" style="text-align:right;">2023 – Present</div>
+        <div class="entry-desc">Led student teams in national AI hackathons.</div>
       </div>
     </section>
 
